@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "HOWAQeoqzHA=",
+  "success": true,
+  "projectFilePath": "C:\\GenAI\\GenAIApp\\GenAIApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ngadige\\.nuget\\packages\\pdfpig\\0.1.14\\pdfpig.0.1.14.nupkg.sha512",
+    "C:\\Users\\ngadige\\.nuget\\packages\\system.net.http.json\\10.0.5\\system.net.http.json.10.0.5.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1510",
+      "level": "Warning",
+      "message": "PackageReference System.Net.Http.Json will not be pruned. Consider removing this package from your dependencies, as it is likely unnecessary.",
+      "projectPath": "C:\\GenAI\\GenAIApp\\GenAIApp.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\GenAI\\GenAIApp\\GenAIApp.csproj",
+      "libraryId": "System.Net.Http.Json",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
